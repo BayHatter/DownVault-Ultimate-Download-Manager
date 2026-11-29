@@ -43,7 +43,7 @@ Official browser store links will be added when the extensions are published.
 
 - **Chrome:** Coming Soon
 - **Firefox:** Coming Soon
-- **Edge:** Coming Soon
+- **Edge:** [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/downvault-%E2%80%93-ultimate-down/dblcemlbapobgjdpiicecefkogambgno)
 
 ## Screenshots
 
