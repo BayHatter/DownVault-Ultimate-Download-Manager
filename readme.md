@@ -42,7 +42,7 @@ DownVault is being prepared for the following browsers:
 Official browser store links will be added when the extensions are published.
 
 - **Chrome:** Coming Soon
-- **Firefox:** Coming Soon
+- **Firefox:** [Install from Firefox Store](https://addons.mozilla.org/en-GB/firefox/addon/ultimate-download-manager/)
 - **Edge:** [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/downvault-%E2%80%93-ultimate-down/dblcemlbapobgjdpiicecefkogambgno)
 
 ## Screenshots
